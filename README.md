@@ -6,14 +6,15 @@
 
 [![Profile Views](https://komarev.com/ghpvc/?username=retr0sity&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/retr0sity)
 
-- MSc student @ **Denmark Technical University (DTU)** — specializing in Cybersecurity
-- Built a **voice-activated grading app** for my BSc thesis using Unity + OpenAI Whisper
+- MSc student @ **Technical University of Denmark (DTU)** — specializing in Cybersecurity
+- Built a **voice-activated grading app** for my BSc thesis using Unity + OpenAI Whisper. [Try it in the browser](https://retr0sity.github.io/speak2sheet/)
+- My website, with all my projects: **[retr0sity.github.io](https://retr0sity.github.io/)**
 - Fun fact: **I spend my free time watching CS YouTubers and reverse engineering how they think (also random gaming and ricing videos)**
 
 ### Connect with me:
 
-<a href="https://www.linkedin.com/in/ioannis-karkalas/" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="30"/></a> &nbsp;
-<a href="https://www.instagram.com/sudotech_cph/" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" width="30"/></a>
+<a href="https://www.linkedin.com/in/ioannis-karkalas/" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" width="30"/></a> &nbsp;
+<a href="https://www.instagram.com/sudotech_cph/" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" width="30"/></a>
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
@@ -37,10 +38,10 @@
 <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/></a>
 </p>
 
-[![retr0sity](https://github-readme-stats.vercel.app/api/top-langs?username=retr0sity&show_icons=true&locale=en&layout=compact)](https://github.com/retr0sity)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/retr0sity/retr0sity/output/languages-dark.svg"><img src="https://raw.githubusercontent.com/retr0sity/retr0sity/output/languages-light.svg" alt="The languages in my public projects"></picture>
 
-[![retr0sity](https://github-readme-stats.vercel.app/api?username=retr0sity&show_icons=true&locale=en)](https://github.com/retr0sity)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/retr0sity/retr0sity/output/numbers-dark.svg"><img src="https://raw.githubusercontent.com/retr0sity/retr0sity/output/numbers-light.svg" alt="My GitHub in numbers"></picture>
 
-[![retr0sity](https://github-readme-streak-stats.herokuapp.com/?user=retr0sity)](https://github.com/retr0sity)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=retr0sity&theme=github-dark-blue"><img src="https://streak-stats.demolab.com/?user=retr0sity" alt="My contribution streak"></picture>
 
-![snake gif](https://raw.githubusercontent.com/retr0sity/retr0sity/output/github-contribution-grid-snake.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/retr0sity/retr0sity/output/github-contribution-grid-snake-dark.svg"><img src="https://raw.githubusercontent.com/retr0sity/retr0sity/output/github-contribution-grid-snake.svg" alt="A snake eating my contributions"></picture>
