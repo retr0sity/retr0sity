@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="170" viewBox="0 0 400 170" role="img" aria-label="Languages in my public projects" font-family="-apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="399" height="169" rx="6" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="24" y="36" font-size="16" font-weight="600" fill="#6b3fc4">Languages in my public projects</text>
+<clipPath id="round"><rect x="24" y="52" width="352" height="8" rx="4"/></clipPath><g clip-path="url(#round)"><rect x="24.00" y="52" width="183.02" height="8" fill="#7355dd"/><rect x="207.02" y="52" width="52.75" height="8" fill="#f1e05a"/><rect x="259.77" y="52" width="41.87" height="8" fill="#222c37"/><rect x="301.64" y="52" width="37.12" height="8" fill="#e34c26"/><rect x="338.76" y="52" width="9.93" height="8" fill="#663399"/><rect x="348.70" y="52" width="9.60" height="8" fill="#3572A5"/><rect x="358.30" y="52" width="9.17" height="8" fill="#555555"/><rect x="367.46" y="52" width="8.54" height="8" fill="#aace60"/></g>
+<circle cx="29" cy="80" r="5" fill="#7355dd"/><text x="42" y="84" font-size="13" fill="#1f2328">C# <tspan fill="#59636e">48.2%</tspan></text>
+<circle cx="213" cy="80" r="5" fill="#f1e05a"/><text x="226" y="84" font-size="13" fill="#1f2328">JavaScript <tspan fill="#59636e">13.9%</tspan></text>
+<circle cx="29" cy="102" r="5" fill="#222c37"/><text x="42" y="106" font-size="13" fill="#1f2328">ShaderLab <tspan fill="#59636e">11.0%</tspan></text>
+<circle cx="213" cy="102" r="5" fill="#e34c26"/><text x="226" y="106" font-size="13" fill="#1f2328">HTML <tspan fill="#59636e">9.8%</tspan></text>
+<circle cx="29" cy="124" r="5" fill="#663399"/><text x="42" y="128" font-size="13" fill="#1f2328">CSS <tspan fill="#59636e">2.6%</tspan></text>
+<circle cx="213" cy="124" r="5" fill="#3572A5"/><text x="226" y="128" font-size="13" fill="#1f2328">Python <tspan fill="#59636e">2.5%</tspan></text>
+<circle cx="29" cy="146" r="5" fill="#555555"/><text x="42" y="150" font-size="13" fill="#1f2328">C <tspan fill="#59636e">2.4%</tspan></text>
+<circle cx="213" cy="146" r="5" fill="#aace60"/><text x="226" y="150" font-size="13" fill="#1f2328">HLSL <tspan fill="#59636e">2.2%</tspan></text>
+</svg>
